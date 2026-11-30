@@ -1,0 +1,103 @@
+{
+ "release": "5.10.246-gki-gf078fbf46bfa",
+ "sections": {
+  "meta": {
+   "kernel_major": 5,
+   "recommend_shizuku": 1,
+   "fallback_route": 0,
+   "safe_mode": 0
+  },
+  "task_struct": {
+   "prio": 132,
+   "normal_prio": 140,
+   "sched_task_group": 784,
+   "pi_lock": 2156,
+   "pi_waiters": 2176,
+   "pi_top_task": 2192,
+   "pi_blocked_on": 2200,
+   "pid": 1480,
+   "tgid": 1484,
+   "atomic_flags": 1424,
+   "real_cred": 1912,
+   "cred": 1920,
+   "comm": 1936,
+   "tasks": 1224,
+   "seccomp": 2120
+  },
+  "cred": {
+   "copy_size": 168,
+   "usage_offset": 0,
+   "usage_value": 1,
+   "caps_offset": 40,
+   "caps_count": 5,
+   "caps_value": 18446744073709551615,
+   "ref_count": 3,
+   "ref0_offset": 128,
+   "ref1_offset": 136,
+   "ref2_offset": 144,
+   "ref3_offset": 0,
+   "ref0_image": 18446743799011016384,
+   "ref1_image": 18446743799011015792,
+   "ref2_image": 18446743799011021216,
+   "ref3_image": 0
+  },
+  "offset": {
+   "init_task": 45072512,
+   "init_cred": 45158640,
+   "empty_zero_page": 47435776,
+   "root_task_group": 47460608,
+   "selinux_enforcing": 49087256,
+   "selinux_blob_sizes": 39712240,
+   "security_hook_heads": 39710552,
+   "slide_nfulnl_logger": 45028696,
+   "slide_loggers_0_1": 45028496,
+   "slide_boot_id": 49215373
+  },
+  "kernel": {
+   "kernel_phys_load": 2818572288,
+   "kernelsnitch_collisions": 8,
+   "mm_struct_sz": 960
+  },
+  "route.select_stack": {
+   "waiter_shift": 18446744073709551614,
+   "enter_delay_us": 50000,
+   "timeout_us": 200000
+  },
+  "execution.recommended_cpus": {
+   "main": 0,
+   "consumer": 1
+  },
+  "execution.heap": {
+   "prepare_max_attempts": 4,
+   "prepare_timeout_ms": 240000,
+   "kernelsnitch_timeout_ms": 60000
+  },
+  "execution.race": {
+   "route_wait_ms": 1000,
+   "route_done_timeout_ms": 300000,
+   "setup_settle_us": 50000,
+   "state_poll_interval_us": 1000
+  },
+  "execution.stages": {
+   "w1_attempts": 15,
+   "w1_settle_us": 100000,
+   "w1_scratch_repair_attempts": 3,
+   "w2_attempts": 15,
+   "w2_settle_us": 100000,
+   "w3_chain_rounds": 3,
+   "w3_attempts": 6,
+   "w3_settle_us": 50000
+  },
+  "execution.handoff": {
+   "pre_dispatch_settle_ms": 2000,
+   "module_poll_attempts": 30,
+   "module_poll_interval_ms": 100,
+   "enforce_poll_attempts": 200,
+   "enforce_poll_interval_ms": 100
+  },
+  "execution.consumer": {
+   "max_calls": 1,
+   "burst_calls": 1
+  }
+ }
+}

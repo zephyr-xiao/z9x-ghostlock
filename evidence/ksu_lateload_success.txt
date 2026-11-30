@@ -1,0 +1,14 @@
+Mon Nov 23 15:33:58 CST 2026
+--- uname
+5.10.246-gki-gf078fbf46bfa
+--- modules
+kernelsu 212992 1 - Live 0xffffffdf0b949000 (O)
+--- enforce
+Enforcing
+--- su
+uid=0(root) gid=0(root) groups=0(root) context=u:r:ksu:s0
+--- ksud
+ksud 3.3.1 (uapi: 5)
+--- manager
+    versionCode=32680 minSdk=31 targetSdk=37
+    versionName=v3.3.1

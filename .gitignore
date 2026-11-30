@@ -1,0 +1,26 @@
+# 临时产物 / 本机环境
+tmp/
+*.log.bak
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 构建产物（保留 prebuilt/ 里的已编版本，忽略本地重编出的中间文件）
+*.o
+*.d
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 个人设备现场数据（不要提交）
+# 内核镜像、dump、panic 记录原始文件都很大且可能含设备信息
+*.bin
+boot.img
+vmlinux*.elf
+Image-*
+z9x_config.txt
